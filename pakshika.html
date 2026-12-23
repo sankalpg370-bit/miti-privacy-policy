@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bharat Kaalchakra Calendar Privacy Policy</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #151E33; background: #FAF6EE; line-height: 1.65; }
+    h1 { color: #1C2D54; }
+    h2 { color: #B54A12; margin-top: 28px; }
+    .note { background: #F9F0D6; border-left: 4px solid #B08016; padding: 12px 16px; border-radius: 6px; }
+    code { background: #F1E9DA; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — Bharat Kaalchakra Calendar</h1>
+  <p><strong>App:</strong> Bharat Kaalchakra Calendar (<code>com.sankalpgupta.pakshika</code>)<br>
+  <strong>Developer:</strong> Sankalp Gupta<br>
+  <strong>Effective Date:</strong> December 23, 2026</p>
+
+  <div class="note">
+    <strong>Summary:</strong> Bharat Kaalchakra Calendar works 100% offline. It has no internet permission, no ads, no analytics, no accounts, and collects or transmits zero personal data.
+  </div>
+
+  <h2>1. Data Collection</h2>
+  <p>Pakshika does not collect, store on external servers, sell, or share any personal information, device identifiers, location data, contacts, photos, or usage analytics.</p>
+
+  <h2>2. Local On-Device Storage</h2>
+  <p>All preferences (theme, Hindi/English language, Purnimanta/Amanta lunar tradition, Devanagari digits, alert toggle) and any personal yearly notes you create are stored exclusively on your device using Android <code>SharedPreferences</code> and a local SQLite database (<code>pakshika_notes.db</code>). Uninstalling the app or clearing app storage permanently removes all local data.</p>
+
+  <h2>3. Permissions Used</h2>
+  <ul>
+    <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Requested for offline 7:30 AM Festival &amp; Ekadashi Morning Alerts (enabled by default; can be turned off anytime in Settings).</li>
+    <li><strong>Run at startup (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used only to reschedule your opted-in offline morning alert after a device restart.</li>
+  </ul>
+  <p>Pakshika does <strong>not</strong> request <code>INTERNET</code>, location, camera, microphone, storage, contacts, SMS, or exact alarm permissions.</p>
+
+  <h2>4. Greeting Card Sharing</h2>
+  <p>When you tap <em>Share Greeting Card</em>, Pakshika renders a temporary PNG image inside its private app cache and passes it through Android's system share sheet using a scoped <code>FileProvider</code> URI. You decide which app or contact receives it.</p>
+
+  <h2>5. Third-Party Services</h2>
+  <p>Pakshika does not include any advertising SDKs, analytics SDKs, crash-reporting SDKs, or cloud backends.</p>
+
+  <h2>6. Children's Privacy</h2>
+  <p>Because Pakshika collects no personal data and requires no network connection, it is safe for general audiences and does not knowingly collect data from anyone, including children.</p>
+
+  <h2>7. Changes to This Policy</h2>
+  <p>If future versions add features affecting privacy, this page and the app's Google Play Data safety declaration will be updated accordingly.</p>
+
+  <h2>8. Contact</h2>
+  <p>For questions about Pakshika or this Privacy Policy, contact:<br>
+  <strong>Developer:</strong> Sankalp Gupta<br>
+  <strong>Email:</strong> <code>sankalp20220730@gmail.com</code></p>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Veko</title>
+  <style>
+    body { max-width: 720px; margin: 48px auto; padding: 0 24px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #141d1b; background: #f4f7f5; line-height: 1.65; }
+    h1 { color: #145c4b; margin-bottom: 4px; }
+    h2 { color: #0c3b30; margin-top: 28px; font-size: 1.08rem; }
+    .meta { color: #5a6863; font-size: 0.92rem; margin-bottom: 24px; }
+    .card { background: #fff; border: 1px solid #d7e1dc; border-radius: 12px; padding: 18px 22px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    code { background: #e4f0eb; color: #0c3b30; padding: 2px 6px; border-radius: 5px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — Veko</h1>
+  <p class="meta">Developer: Sankalp Gupta &middot; Effective Date: December 22, 2026 &middot; App ID: <code>com.sankalpgupta.veko</code> &middot; Version: 1.2.0</p>
+
+  <div class="card">
+    <p><strong>Short version:</strong> Veko works 100% offline. It does <strong>not</strong> request internet, camera, SMS, call-log, location, contacts, or storage permissions. It has no accounts, no ads, no analytics, and never sends your text, photos, receipts, passwords, QR codes, or saved items to any server.</p>
+  </div>
+
+  <h2>1. Information We Collect</h2>
+  <p>None. Veko does not collect, transmit, rent, or sell any personal data. On-device image text recognition (Google ML Kit Latin bundled locally), smart action parsing, QR code generation (ZXing), bill/discount/unit calculators, password generation (<code>SecureRandom</code>), and the local Vault all run exclusively on your device.</p>
+
+  <h2>2. Local On-Device Storage &amp; Backups</h2>
+  <p>Items you explicitly save inside Veko (such as expenses, links, Wi-Fi passwords, codes, reminders, and notes) are stored inside a private local SQLite database protected by Android app sandboxing. You control your data completely:</p>
+  <ul>
+    <li>Delete any single item inside the <strong>Vault</strong> tab (with Undo), or clear the entire Vault in <strong>Settings</strong>.</li>
+    <li>Export your saved items as a local <strong>CSV</strong> or <strong>JSON backup</strong> file to a folder you choose, or restore a previous JSON backup offline.</li>
+    <li>Temporary camera photos and generated QR PNGs live strictly in the app's private cache directory and are never uploaded anywhere.</li>
+  </ul>
+
+  <h2>3. Permissions Used</h2>
+  <p>Veko intentionally strips network permissions (<code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>) injected transitively by bundled libraries. Veko requests <strong>zero</strong> user-facing permissions — no Internet, Camera, SMS, Call Log, Contacts, Location, Microphone, Broad Storage, or Accessibility access.</p>
+  <p>Instead, Veko uses privacy-friendly Android system mechanisms: the Photo Picker, system Camera intent, Share Sheet (<code>ACTION_SEND</code>), text-selection menu (<code>ACTION_PROCESS_TEXT</code>), a static Home-Screen Widget, a Quick Settings Tile, and standard implicit intents (<code>ACTION_VIEW</code>, <code>ACTION_DIAL</code>, <code>ACTION_SENDTO</code>, <code>geo:</code>, <code>upi://</code>, and Calendar insert).</p>
+
+  <h2>4. Third-Party Libraries &amp; Children</h2>
+  <p>Veko bundles Google ML Kit Latin Text Recognition (strictly for offline OCR) and ZXing Core (strictly for offline QR matrix rendering). No ad networks, crash-reporting clouds, or tracking SDKs are included. Because no personal data is collected from any user of any age, Veko is safe for all audiences.</p>
+
+  <h2>5. Contact</h2>
+  <p>Questions about this policy can be sent to developer <strong>Sankalp Gupta</strong> at <code>sankalp20220730@gmail.com</code>.</p>
+</body>
+</html>
